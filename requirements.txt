@@ -1,0 +1,8 @@
+streamlit
+pandas
+requests
+plotly
+altair
+streamlit-option-menu
+streamlit-authenticator
+python-dotenv
